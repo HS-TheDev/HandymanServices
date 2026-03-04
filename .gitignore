@@ -1,0 +1,29 @@
+# Backend (.NET)
+backend/**/bin/
+backend/**/obj/
+backend/**/.vs/
+backend/**/*.user
+backend/**/*.suo
+backend/**/appsettings.Development.json
+
+# Frontend (React Native)
+frontend/node_modules/
+frontend/.gradle/
+frontend/android/app/build/
+frontend/android/.gradle/
+frontend/ios/Pods/
+frontend/ios/build/
+frontend/.metro-health-check*
+frontend/.expo/
+
+# Large font installer files
+*.dmg
+*.pkg
+**/Payload
+**/Payload~
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
